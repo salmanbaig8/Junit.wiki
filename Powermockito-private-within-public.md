@@ -14,3 +14,8 @@ Exception exception = assertThrows(CustomException.class, () -> {
         String expectedMessage = "Check the Mapping";
         String actualMessage = exception.getMessage();
         assertTrue(actualMessage.contains(expectedMessage));
+
+#private method with param
+impl mock= PowerMockito.spy(new impl(repo1, repo2));
+PowerMockito.when(mock, PowerMockito.method(impl.class, "methodname", String.class))
+        .withArguments(Mockito.anyString()).thenReturn(list);
