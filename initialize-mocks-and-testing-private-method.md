@@ -17,5 +17,7 @@
 
  Method method = impl.class.getDeclaredMethod("methodname", List.class, object.class, Long.class, String.class);
         method.setAccessible(true);
+	List<String> output = (List<String>) method.invoke(mock, "1");
+
         method.invoke(impl, paramlist, paramobj, minutes, param);
  
